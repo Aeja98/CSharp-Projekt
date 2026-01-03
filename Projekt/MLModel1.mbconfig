@@ -1,0 +1,349 @@
+﻿{
+  "Scenario": "Classification",
+  "DataSource": {
+    "Version": 3,
+    "EscapeCharacter": "\"",
+    "ReadMultiLines": false,
+    "KeepDiacritics": false,
+    "KeepPunctuations": false,
+    "AllowQuoting": false,
+    "Type": "TabularFile",
+    "FilePath": "C:\\Users\\angel\\Desktop\\Webbutveckling\\Programmering i C#\\Projekt\\Projekt\\Projekt\\tasks.csv",
+    "Delimiter": ",",
+    "DecimalMarker": ".",
+    "HasHeader": true,
+    "ColumnProperties": [
+      {
+        "ColumnName": "EstimatedHours",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Difficulty",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "DaysUntilDue",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Category",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "PriorityTier",
+        "ColumnPurpose": "Label",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      }
+    ]
+  },
+  "Environment": {
+    "Type": "LocalCPU",
+    "Version": 1
+  },
+  "RunHistory": {
+    "Version": 3,
+    "Type": "Result",
+    "Trials": [
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "SdcaMaximumEntropyMulti",
+        "Score": 0.975,
+        "RuntimeInSeconds": 0.426,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e9 * e11",
+          "e0": {
+            "OutputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ],
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ]
+          },
+          "e1": {
+            "InputColumnName": "Category",
+            "OutputColumnName": "Category"
+          },
+          "e11": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e2": {
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue",
+              "Category"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e3": {
+            "OutputColumnName": "PriorityTier",
+            "InputColumnName": "PriorityTier",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e9": {
+            "L1Regularization": 0.058197107,
+            "L2Regularization": 0.03125,
+            "LabelColumnName": "PriorityTier",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "SdcaMaximumEntropyMulti",
+        "Score": 0.975,
+        "RuntimeInSeconds": 0.33,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e9 * e11",
+          "e0": {
+            "OutputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ],
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ]
+          },
+          "e1": {
+            "InputColumnName": "Category",
+            "OutputColumnName": "Category"
+          },
+          "e11": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e2": {
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue",
+              "Category"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e3": {
+            "OutputColumnName": "PriorityTier",
+            "InputColumnName": "PriorityTier",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e9": {
+            "L1Regularization": 0.03125,
+            "L2Regularization": 0.053324368,
+            "LabelColumnName": "PriorityTier",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "SdcaMaximumEntropyMulti",
+        "Score": 0.95833333333333337,
+        "RuntimeInSeconds": 0.32,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e9 * e11",
+          "e0": {
+            "OutputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ],
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ]
+          },
+          "e1": {
+            "InputColumnName": "Category",
+            "OutputColumnName": "Category"
+          },
+          "e11": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e2": {
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue",
+              "Category"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e3": {
+            "OutputColumnName": "PriorityTier",
+            "InputColumnName": "PriorityTier",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e9": {
+            "L1Regularization": 0.035683516,
+            "L2Regularization": 0.03125,
+            "LabelColumnName": "PriorityTier",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "SdcaMaximumEntropyMulti",
+        "Score": 0.95833333333333337,
+        "RuntimeInSeconds": 0.244,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e9 * e11",
+          "e0": {
+            "OutputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ],
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ]
+          },
+          "e1": {
+            "InputColumnName": "Category",
+            "OutputColumnName": "Category"
+          },
+          "e11": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e2": {
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue",
+              "Category"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e3": {
+            "OutputColumnName": "PriorityTier",
+            "InputColumnName": "PriorityTier",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e9": {
+            "L1Regularization": 0.03125,
+            "L2Regularization": 0.03125,
+            "LabelColumnName": "PriorityTier",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "SdcaMaximumEntropyMulti",
+        "Score": 0.95833333333333337,
+        "RuntimeInSeconds": 0.42,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e9 * e11",
+          "e0": {
+            "OutputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ],
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue"
+            ]
+          },
+          "e1": {
+            "InputColumnName": "Category",
+            "OutputColumnName": "Category"
+          },
+          "e11": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e2": {
+            "InputColumnNames": [
+              "EstimatedHours",
+              "Difficulty",
+              "DaysUntilDue",
+              "Category"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e3": {
+            "OutputColumnName": "PriorityTier",
+            "InputColumnName": "PriorityTier",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e9": {
+            "L1Regularization": 0.040260494,
+            "L2Regularization": 0.03125,
+            "LabelColumnName": "PriorityTier",
+            "FeatureColumnName": "Features"
+          }
+        }
+      }
+    ],
+    "Estimators": {
+      "e0": "ReplaceMissingValues",
+      "e1": "FeaturizeText",
+      "e2": "Concatenate",
+      "e3": "MapValueToKey",
+      "e4": "FastTreeOva",
+      "e5": "FastForestOva",
+      "e6": "LightGbmMulti",
+      "e7": "LbfgsLogisticRegressionOva",
+      "e8": "LbfgsMaximumEntropyMulti",
+      "e9": "SdcaMaximumEntropyMulti",
+      "e10": "SdcaLogisticRegressionOva",
+      "e11": "MapKeyToValue"
+    },
+    "Schema": "e0 * e1 * e2 * e3 * (e4 + e5 + e6 + e7 + e8 + e9 + e10) * e11",
+    "MetricName": "MacroAccuracy",
+    "ModelFilePath": "C:\\Users\\angel\\Desktop\\Webbutveckling\\Programmering i C#\\Projekt\\Projekt\\Projekt\\MLModel1.mlnet"
+  },
+  "Type": "TrainingConfig",
+  "Version": 5,
+  "TrainingOption": {
+    "Version": 2,
+    "Subsampling": false,
+    "Type": "ClassificationTrainingOption",
+    "TrainingTime": 60,
+    "LabelColumn": "PriorityTier",
+    "ValidationOption": {
+      "Version": 0,
+      "Type": "CrossValidationValidationOption",
+      "NumberOfFolds": 5
+    }
+  }
+}
